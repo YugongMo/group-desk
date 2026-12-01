@@ -102,6 +102,27 @@
       will-change: transform;
     }
     #error { text-align: center; }
+    /* Console: the same boot screen Console draws next (C mark, empty bar, ruler; Console's next skin, 90-intro.css), at the
+       same place, so the hand-over to the widget's own #gd-boot-cover cannot be seen. */
+    html[data-app="console"] #gd-launch-cover {
+      padding: 55px 24px 0; background: #F4F4F2; color: #161616;
+      font-family: "CS Plex", "IBM Plex Sans", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", system-ui, sans-serif;
+    }
+    html[data-app="console"] #gd-launch-cover .gd-boot-panel { gap: 22px; width: 320px; }
+    html[data-app="console"] #gd-launch-cover .ttl { gap: 0; font-size: 0; }
+    html[data-app="console"] #gd-launch-cover .ttl i {
+      width: 56px; height: 52px; border-radius: 0; background: #F3DE79; color: #161616; font: 800 30px "CS Plex", "IBM Plex Sans", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", system-ui, sans-serif;
+      font-style: normal; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+    }
+    html[data-app="console"] #gd-launch-cover .gd-boot-route { height: 4px; background: color-mix(in srgb, #161616 12%, #F4F4F2); }
+    html[data-app="console"] #gd-launch-cover .gd-boot-dots { display: none; }
+    html[data-app="console"] #gd-launch-cover .gd-boot-marker { visibility: hidden; }
+    html[data-app="console"] #gd-launch-cover .gd-boot-loading {
+      width: 320px; height: 4px; padding: 0; font-size: 0; letter-spacing: 0;
+      background: repeating-linear-gradient(90deg, #161616 0 1px, transparent 1px 16px);
+    }
+    html[data-app="console"] #gd-launch-cover .gd-boot-loading span { display: none; }
+    html[data-app="console"] #error { color: #5C5C5C; font: 12px "CS Plex", "IBM Plex Sans", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", system-ui, sans-serif; }
   </style>
   <script defer src="loader.js"></script>
 </head>
