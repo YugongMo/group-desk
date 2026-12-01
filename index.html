@@ -114,6 +114,13 @@
       width: 56px; height: 52px; border-radius: 0; background: #F3DE79; color: #161616; font: 800 30px "CS Plex", "IBM Plex Sans", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", system-ui, sans-serif;
       font-style: normal; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
     }
+    /* The C is drawn, not typed: the launcher has no CS Plex (Console loads it from CS_Libs), and a fallback font
+       (e.g. Microsoft YaHei) would change the letter at the hand-over. Path = CS Plex "C" at weight 700, 30px, placed
+       where Console's flex-centred glyph sits. */
+    html[data-app="console"] #gd-launch-cover .console-brand .ttl i {
+      color: transparent;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 52'%3E%3Cpath fill='%23161616' transform='translate%2818.235 38%29 scale%28.03 -.03%29' d='M359 -12Q265 -12 195.5 28.0Q126 68 88.0 147.0Q50 226 50 344Q50 462 88.0 543.5Q126 625 195.5 667.5Q265 710 359 710Q455 710 518.5 670.0Q582 630 620 546L489 478Q476 522 445.5 548.5Q415 575 359 575Q292 575 251.5 531.5Q211 488 211 405V293Q211 211 251.5 167.0Q292 123 359 123Q415 123 448.5 153.5Q482 184 498 227L622 155Q583 76 519.0 32.0Q455 -12 359 -12Z'/%3E%3C/svg%3E") center / 56px 52px no-repeat, #F3DE79;
+    }
     html[data-app="console"] #gd-launch-cover .gd-boot-route { height: 4px; background: color-mix(in srgb, #161616 12%, #F4F4F2); }
     html[data-app="console"] #gd-launch-cover .gd-boot-dots { display: none; }
     html[data-app="console"] #gd-launch-cover .gd-boot-marker { visibility: hidden; }
